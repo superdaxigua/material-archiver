@@ -73,6 +73,8 @@
 - [照片、XMP 与 Live Photo 的整理规则](docs/associated-resources.md)
 - [从旧版本升级](docs/associated-resources.md#从旧版本升级)
 - [常见问题](docs/faq.md)
+- [素材归档隐私说明](docs/privacy.md)
+- [素材归档使用说明](docs/terms.md)
 - [版本更新记录](CHANGELOG.md)
 - [发布文件校验](docs/downloads.md)
 

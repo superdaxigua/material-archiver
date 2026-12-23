@@ -34,4 +34,4 @@ JPEG、DNG 和 TIFF 的归档副本将星级写入内嵌 XMP，其他格式使�
 
 若遇到 Gemini 限流，应用会等待并自动重试。持续受限时任务暂停并保留待评照片。核对并保存配额后，再继续或重试失败项。
 
-[返回首页](../README.md) · [照片与 XMP 配套说明](associated-resources.md)
+[返回首页](../README.md) · [照片与 XMP 配套说明](associated-resources.md) · [素材归档隐私说明](privacy.md)
