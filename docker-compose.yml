@@ -1,6 +1,6 @@
 services:
   archiver:
-    image: superdaxigua/material-archiver:1.3.3
+    image: superdaxigua/material-archiver:1.4.5
     ports:
       - "8765:8765"
     environment:
